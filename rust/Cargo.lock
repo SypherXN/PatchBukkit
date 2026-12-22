@@ -3458,7 +3458,6 @@ dependencies = [
 [[package]]
 name = "pumpkin"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "aes 0.9.3",
  "arc-swap",
@@ -3528,7 +3527,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-api-macros"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "proc-macro-error2",
  "proc-macro2",
@@ -3539,7 +3537,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-codecs"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "serde_json",
  "tracing",
@@ -3548,7 +3545,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-config"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "pumpkin-util",
  "serde",
@@ -3560,7 +3556,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-data"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "crc-fast",
  "phf",
@@ -3573,7 +3568,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-gametest"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "async-trait",
  "pumpkin-data",
@@ -3589,7 +3583,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-inventory"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "pumpkin-data",
  "pumpkin-nbt",
@@ -3605,7 +3598,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-macros"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "heck",
  "proc-macro-error2",
@@ -3618,7 +3610,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-nbt"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "bytes",
  "cesu8",
@@ -3632,7 +3623,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-plugin-runtime"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "futures",
  "thiserror 2.0.20",
@@ -3644,7 +3634,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-protocol"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "aes 0.9.3",
  "async-compression",
@@ -3670,7 +3659,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-util"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "base64 0.23.1",
  "bytes",
@@ -3698,7 +3686,6 @@ dependencies = [
 [[package]]
 name = "pumpkin-world"
 version = "0.1.0-dev+26.2-26.45"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin.git?branch=master#55762a50d21ecaff480c95f1ac4017342b017d02"
 dependencies = [
  "arc-swap",
  "bitflags 2.13.1",
